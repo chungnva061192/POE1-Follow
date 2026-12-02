@@ -1,5 +1,11 @@
 {
-  "LeaguePoeNinja" : "Standard",
-  "DivMuaVe": 1,
-  "SoSetVe": 5
+  "LeaguePoeNinja": "Covens",
+  "DiscordWebhookBigDrop": {
+    "webhookUrl": "",
+    "MinDivineValue": 10
+  },
+  "DiscordWebhookMerchantSale": {
+    "webhookUrl": "",
+    "MinDivineValue": 10
+  }
 }
